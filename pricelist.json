@@ -1300,6 +1300,26 @@
     "raynet_cost": null
   },
   {
+    "sku": "led-obvod-cct",
+    "category": "elektro",
+    "name": "Obvodové ambientní LED osvětlení CCT – cena za bm vč. montáže",
+    "name_en": "Perimeter ambient CCT LED lighting – price per metre incl. installation",
+    "description": "Kompletní CCT systém včetně receiveru a napájecího trafa. Cena 1 400 Kč / bm je konečná včetně montáže (osvětlení 1 100 Kč / bm + montáž 300 Kč / bm). Celková cena = skutečná délka obvodových částí pergoly (bm) × 1 400 Kč. Bez slevy.",
+    "standard_price": 1400,
+    "price_formula": null,
+    "currency": "CZK",
+    "unit": "bm",
+    "cost": 850,
+    "cost_percent": null,
+    "discount": null,
+    "delivery_weeks": "8-9",
+    "color_summary": null,
+    "description_en": "Complete CCT system including receiver and power supply. The price of CZK 1,400 per metre is final, including installation (lighting CZK 1,100 / m + installation CZK 300 / m). Total price = actual length of the pergola perimeter parts (m) × CZK 1,400. No discount.",
+    "color_summary_en": null,
+    "raynet_description": null,
+    "raynet_cost": null
+  },
+  {
     "sku": "maxi-thermo",
     "category": "maxi",
     "name": "ALUX MAXI Thermo",
