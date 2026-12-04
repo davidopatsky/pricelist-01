@@ -106,7 +106,7 @@
   ],
   "matrices": [
     {
-      "sku": "screen-a-b2b",
+      "sku": "screen-typ-a-b2b",
       "base_sku": "screen-a",
       "category": "vypln",
       "name": "Screenové rolety A B2B",
@@ -136,7 +136,7 @@
           "matrix": "prices"
         }
       ],
-      "price_levels_note": "Nákup partner = nákup ALUX + 20 %; prodejní bez slevy = nákup partner / 0,58. Všechny tři matice v products/b2b/screen-a-b2b/prices.json; cost_percent = nákup ALUX (jako v pricelist.json). Nákup ALUX je interní — partnerům neuvádět. Lakování na jinou RAL 3 000 Kč za box (options.atypicka_barva)."
+      "price_levels_note": "Nákup partner = nákup ALUX + 20 %; prodejní bez slevy = nákup partner / 0,58. Všechny tři matice v products/b2b/screen-typ-a-b2b/prices.json; cost_percent = nákup ALUX (jako v pricelist.json). Nákup ALUX je interní — partnerům neuvádět. Lakování na jinou RAL 3 000 Kč za box (options.atypicka_barva)."
     }
   ]
 }

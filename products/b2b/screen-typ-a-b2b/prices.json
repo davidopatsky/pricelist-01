@@ -1,5 +1,5 @@
 {
-  "sku": "screen-a-b2b",
+  "sku": "screen-typ-a-b2b",
   "type": "matrix",
   "currency": "CZK",
   "note": "Tři cenové úrovně (price_levels). Lakování na jinou RAL: 3 000 Kč za box (options.atypicka_barva, prodejní cena). 0 = nevyrábí se.",
